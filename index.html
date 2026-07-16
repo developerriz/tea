@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Two Leaves and a Bud | Whole Leaf Tea for Every Ritual</title>
+    <meta
+      name="description"
+      content="Two Leaves and a Bud offers premium whole leaf tea sachets, matcha, chai lattes, and herbal teas. Born in Colorado, crafted for tea lovers everywhere."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="top-bar">FREE US SHIPPING FOR ORDERS OVER $75</div>
+
+    <!-- Site Header -->
+    <header class="site-header" id="site-header">
+      <nav class="nav nav-left" aria-label="Primary navigation">
+        <a href="#shop" id="nav-shop">Shop <i class="ri-arrow-down-s-line caret-icon"></i></a>
+        <a href="#discover" id="nav-learn">Learn <i class="ri-arrow-down-s-line caret-icon"></i></a>
+        <a href="#reviews" id="nav-reviews">Reviews <i class="ri-star-fill nav-star-icon"></i></a>
+      </nav>
+      <a class="brand" href="#top-bar" aria-label="Two Leaves and a Bud home">
+        <img src="assets/Twoleaves_logo.svg" alt="Two Leaves and a Bud logo" />
+      </a>
+      <nav class="nav nav-right" aria-label="Secondary navigation">
+        <a href="#account" id="nav-account">My Account</a>
+        <a href="#partners" id="nav-partners">Cafe &amp; Wholesale Partners</a>
+        <a href="#journal" id="nav-journal">Tea Journal</a>
+        <a href="#cart" class="cart-link" aria-label="Shopping cart, 0 items" id="nav-cart">
+          <i class="ri-shopping-bag-line cart-icon-ri"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== HERO SECTION ===== -->
+      <section class="hero" id="hero-section">
+        <div class="hero-scene">
+          <img
+            src="assets/hero_matcha_scene.png"
+            alt="Matcha tea scene with whisk, latte glass, ceramic mug and tin"
+            class="hero-bg-img"
+          />
+          <div class="hero-overlay"></div>
+          <div class="hero-copy">
+            <h1>Meet Your<br />Matcha</h1>
+            <p>
+              Whether your mornings are more grab-and-go or intentional
+              and slow, we have matcha and matcha lattes for every ritual.
+            </p>
+            <a href="#shop" class="pill-button dark" id="hero-shop-btn">Shop Now</a>
+          </div>
+          <button
+            class="carousel-arrow right"
+            type="button"
+            aria-label="Next feature"
+            id="hero-next-btn"
+          ><i class="ri-arrow-right-s-line"></i></button>
+          <button
+            class="scroll-chip"
+            type="button"
+            aria-label="Scroll down to shop"
+            id="scroll-down-btn"
+            onclick="document.getElementById('best-sellers-section').scrollIntoView({behavior:'smooth'})"
+          ><i class="ri-arrow-down-line"></i></button>
+        </div>
+      </section>
+
+      <!-- ===== BEST SELLERS ===== -->
+      <section class="best-sellers" id="best-sellers-section">
+        <div class="intro-block center">
+          <h2>
+            A <em>great</em> cup starts with a careful pluck - the top two leaves and a bud.
+          </h2>
+          <span class="stamp lavender">Best Sellers</span>
+        </div>
+        <div class="product-row" role="list">
+
+          <!-- Product 1: Tropical Green -->
+          <div class="product-card lime" role="listitem" id="product-tropical-green">
+            <div class="product-meta">
+              <span class="tag">Tea Sachets</span>
+              <span class="rating">4.71 (84)</span>
+            </div>
+            <div class="product-visual-wrap">
+              <img
+                src="assets/product_tropical_green.png"
+                alt="Organic Tropical Green Tea box"
+                class="product-img"
+              />
+              <button class="add-chip" type="button" aria-label="Add Organic Tropical Green Tea to cart" id="add-tropical-green">
+                <i class="ri-add-line"></i><span>Add</span>
+              </button>
+            </div>
+            <h3>Organic Tropical Green Tea</h3>
+            <p class="price">From $11.95</p>
+            <p class="description">Our Organic Tropical Green is a fruity and fun take on a classic green tea.</p>
+          </div>
+
+          <!-- Product 2: Ceremonial Matcha -->
+          <div class="product-card green" role="listitem" id="product-matcha">
+            <div class="product-meta">
+              <span class="tag">Matcha</span>
+              <span class="rating">4 (1)</span>
+            </div>
+            <div class="product-visual-wrap">
+              <img
+                src="assets/product_matcha_tin.png"
+                alt="Organic Ceremonial Matcha 1 oz Tin"
+                class="product-img"
+              />
+              <button class="add-chip" type="button" aria-label="Add Organic Ceremonial Matcha to cart" id="add-matcha">
+                <i class="ri-add-line"></i><span>Add</span>
+              </button>
+            </div>
+            <h3>Organic Ceremonial Matcha - 1 oz Tin</h3>
+            <p class="price">From $23.95</p>
+            <p class="description">Our Ceremonial Matcha is organic and ceremonial-grade Japanese matcha.</p>
+          </div>
+
+          <!-- Product 3: Peppermint -->
+          <div class="product-card mint" role="listitem" id="product-peppermint">
+            <div class="product-meta">
+              <span class="tag">Naked Sachets</span>
+              <span class="rating">5 (12)</span>
+            </div>
+            <div class="product-visual-wrap">
+              <img
+                src="assets/product_peppermint.png"
+                alt="Organic Peppermint 50 Naked Tea Sachets"
+                class="product-img"
+              />
+              <button class="add-chip" type="button" aria-label="Add Organic Peppermint to cart" id="add-peppermint">
+                <i class="ri-add-line"></i><span>Add</span>
+              </button>
+            </div>
+            <h3>Organic Peppermint - 50 Naked Tea Sachets</h3>
+            <p class="price">$21.95</p>
+            <p class="description">Our organic Peppermint tea is made from peppermint grown in Washington State.</p>
+          </div>
+
+          <!-- Product 4: Earl Grey -->
+          <div class="product-card sky" role="listitem" id="product-earl-grey">
+            <div class="product-meta">
+              <span class="tag">Naked Sachets</span>
+              <span class="rating">4.57 (42)</span>
+            </div>
+            <div class="product-visual-wrap">
+              <img
+                src="assets/product_earl_grey.png"
+                alt="Organic Earl Grey 50 Naked Tea Sachets"
+                class="product-img"
+              />
+              <button class="add-chip" type="button" aria-label="Add Organic Earl Grey to cart" id="add-earl-grey">
+                <i class="ri-add-line"></i><span>Add</span>
+              </button>
+            </div>
+            <h3>Organic Earl Grey - 50 Naked Tea Sachets</h3>
+            <p class="price">$21.95</p>
+            <p class="description">Earl Grey's distinctive aroma comes from bergamot - a citrus fruit about the size of an orange.</p>
+          </div>
+
+          <!-- Product 5: Herbal Tea Trio -->
+          <div class="product-card peach" role="listitem" id="product-herbal-trio">
+            <div class="product-meta">
+              <span class="tag">Gifts &amp; Samplers</span>
+              <span class="rating">5 (2)</span>
+            </div>
+            <div class="product-visual-wrap">
+              <img
+                src="assets/product_herbal_trio.png"
+                alt="Herbal Tea Trio gift sampler"
+                class="product-img"
+              />
+              <button class="add-chip" type="button" aria-label="Add Herbal Tea Trio to cart" id="add-herbal-trio">
+                <i class="ri-add-line"></i><span>Add</span>
+              </button>
+            </div>
+            <h3>Herbal Tea Trio</h3>
+            <p class="price">$33.30</p>
+            <p class="description">A trio of soothing herbal teas.</p>
+          </div>
+
+        </div>
+        <!-- Pagination dots -->
+        <div class="slider-dots" role="tablist" aria-label="Product pages">
+          <span class="active" role="tab" aria-selected="true"></span>
+          <span role="tab" aria-selected="false"></span>
+        </div>
+        <div class="section-cta">
+          <a href="#discover" class="pill-button dark wide" id="explore-all-teas-btn">Explore All Teas</a>
+        </div>
+      </section>
+
+      <!-- ===== DISCOVER SECTION ===== -->
+      <section class="discover" id="discover">
+        <div class="discover-panel">
+          <span class="stamp orange">Discover</span>
+          <h2>
+            Let's find a cup that fits the <em>moment.</em><br />
+            What are you searching for?
+          </h2>
+          <div class="search-shell">
+            <input
+              type="text"
+              placeholder="iced tea"
+              aria-label="Search for tea"
+              id="tea-search-input"
+            />
+          </div>
+          <p class="eyebrow-copy">OR EXPLORE BY VIBE...</p>
+          <div class="chip-cloud" role="list" aria-label="Browse by mood">
+            <span role="listitem">A Sweet Treat</span>
+            <span role="listitem">Evening Unwind</span>
+            <span role="listitem">Focused &amp; Clear</span>
+            <span role="listitem">Caffeine!</span>
+            <span role="listitem">Caffeine-Free</span>
+            <span role="listitem">Ceremony-Worthy</span>
+            <span role="listitem">Whole Leaf</span>
+            <span role="listitem">Over Ice</span>
+            <span role="listitem">Lattes</span>
+            <span role="listitem">Black Tea</span>
+            <span role="listitem">Green Tea</span>
+            <span role="listitem">Herbal Tea</span>
+            <span role="listitem">Organic</span>
+            <span role="listitem">Barista Favorite</span>
+            <span role="listitem">Calm &amp; Cozy</span>
+            <span role="listitem">Fruit Forward</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ORIGINS SECTION ===== -->
+      <section class="origins" id="origins">
+        <img
+          src="assets/forest_mountains_colorado.png"
+          alt="Aerial view of Colorado mountain forest"
+          class="origins-bg"
+        />
+        <div class="origins-content">
+          <div class="forest-badge" aria-label="From Farm to Kettle, From Mountains to Mug">
+            <span class="badge-text">From Farm<br/>to Kettle</span>
+            <span class="badge-sub">From Mountains to Mug</span>
+          </div>
+          <span class="stamp blue">Our Origins</span>
+          <h2>Born in<br/>Colorado</h2>
+          <p class="origins-story">
+            Our founder, Richard, started Two Leaves and a Bud in pursuit
+            of a truly great cup. Two decades later, that same care and
+            curiosity guide everything we make.
+          </p>
+          <div class="origins-values" role="list">
+            <div class="value-badge" role="listitem">
+              <div class="value-icon value-icon-quality"></div>
+              <span>Quality, Without<br/>Pretense</span>
+            </div>
+            <div class="value-badge" role="listitem">
+              <div class="value-icon value-icon-care"></div>
+              <span>Care for People<br/>&amp; Planet</span>
+            </div>
+            <div class="value-badge" role="listitem">
+              <div class="value-icon value-icon-sourcing"></div>
+              <span>Transparent<br/>Sourcing</span>
+            </div>
+          </div>
+          <a href="#partners" class="pill-button light" id="our-story-btn">Our Story</a>
+        </div>
+      </section>
+
+      <!-- ===== REVIEWS SECTION ===== -->
+      <section class="reviews-section" id="reviews">
+        <div class="intro-block narrow">
+          <span class="stamp green">Reviews</span>
+          <h2>
+            Loved by tea people <em>everywhere.</em><br />Here's what they're saying.
+          </h2>
+        </div>
+        <div class="review-row" role="list">
+
+          <div class="review-card coral" role="listitem" id="review-chai">
+            <p class="quote">"The right amount of spice."</p>
+            <p class="reviewer">Angelina R.</p>
+            <div class="review-product">
+              <img src="assets/product_chai_pouch.png" alt="Organic Mountain High Chai" class="review-product-img" />
+              <strong>Organic Mountain High Chai</strong>
+              <a href="#shop" class="mini-button" id="review-chai-shop">Shop</a>
+            </div>
+          </div>
+
+          <div class="review-card lime" role="listitem" id="review-matcha-mint">
+            <p class="quote long">
+              "This drink is incredibly refreshing, especially when served over ice. It's light, crisp, and instantly cooling, making it perfect for a quick refresh any time of day."
+            </p>
+            <p class="reviewer">Jacob K.</p>
+            <div class="review-product">
+              <img src="assets/product_peppermint.png" alt="Organic Matcha Mint" class="review-product-img" />
+              <strong>Organic Matcha Mint</strong>
+              <a href="#shop" class="mini-button" id="review-matcha-mint-shop">Shop</a>
+            </div>
+          </div>
+
+          <div class="review-card gold" role="listitem" id="review-golden-latte">
+            <p class="quote">
+              "One sip and you can feel the difference—clean energy, rich flavor, and all the good stuff your body loves. Literally liquid GOLD."
+            </p>
+            <p class="reviewer">Harrison G.</p>
+            <div class="review-product">
+              <img src="assets/product_chai_pouch.png" alt="Two Roots Golden Latte Mix" class="review-product-img" />
+              <strong>Two Roots Golden Latte Mix</strong>
+              <a href="#shop" class="mini-button" id="review-golden-shop">Shop</a>
+            </div>
+          </div>
+
+          <div class="review-card fresh" role="listitem" id="review-tropical">
+            <p class="quote">"Soo tasty and energizing."</p>
+            <p class="reviewer">Gracie M.</p>
+            <div class="review-product">
+              <img src="assets/product_tropical_green.png" alt="Organic Tropical Green Tea" class="review-product-img" />
+              <strong>Organic Tropical Green Tea</strong>
+              <a href="#shop" class="mini-button" id="review-tropical-shop">Shop</a>
+            </div>
+          </div>
+
+          <div class="review-card lilac" role="listitem" id="review-jasmine">
+            <p class="quote">"The perfect start to my day."</p>
+            <p class="reviewer">Jorge F.</p>
+            <div class="review-product">
+              <img src="assets/product_earl_grey.png" alt="Jasmine Petal Tea" class="review-product-img" />
+              <strong>Jasmine Petal</strong>
+              <a href="#shop" class="mini-button" id="review-jasmine-shop">Shop</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== CAFE & PARTNERS SECTION ===== -->
+      <section class="partners" id="partners">
+        <div class="partners-image">
+          <img
+            src="assets/cafe_matcha_hands.png"
+            alt="Hands holding iced matcha latte at a cafe"
+            class="partners-photo"
+          />
+        </div>
+        <div class="partners-copy">
+          <h2>Our Cafe &amp;<br />Wholesale Partners</h2>
+          <p>
+            From local cafés to national chains, our teas
+            power thousands of baristas every day.
+          </p>
+          <a href="#footer" class="pill-button light" id="partners-learn-btn">Learn More</a>
+        </div>
+      </section>
+
+      <!-- ===== LATTES SHOWCASE ===== -->
+      <section class="lattes-showcase" id="lattes">
+        <div class="latte-header">
+          <span class="stamp peachy">Our Lattes</span>
+          <h2>Barista Blends for Every Mood</h2>
+          <p>(No Training Required)</p>
+        </div>
+        <div class="latte-stage">
+          <button
+            class="carousel-arrow left"
+            type="button"
+            aria-label="Previous latte"
+            id="latte-prev-btn"
+          ><i class="ri-arrow-left-s-line"></i></button>
+          <div class="latte-visual">
+            <img
+              src="assets/product_chai_pouch.png"
+              alt="Nice Chai Tea Latte Blend pouch"
+              class="latte-product-img"
+            />
+          </div>
+          <div class="latte-copy">
+            <span class="stamp orange small">Nice</span>
+            <h3>Chai<br />Latte Mix</h3>
+            <p>
+              Our Nice Chai is a not too sweet, not too spicy,
+              powdered latte mix meant for making tea lattes simple.
+            </p>
+            <a href="#shop" class="pill-button light" id="latte-shop-btn">Shop Now</a>
+          </div>
+          <button
+            class="carousel-arrow right"
+            type="button"
+            aria-label="Next latte"
+            id="latte-next-btn"
+          ><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+      </section>
+
+      <!-- ===== JOURNAL SECTION ===== -->
+      <section class="journal" id="journal">
+        <div class="intro-block narrow journal-intro">
+          <span class="stamp goldish">Journal</span>
+          <h2>
+            A community steeped in <em>curiosity.</em> Explore recipes, culture,
+            and everyday tea wisdom.
+          </h2>
+        </div>
+        <div class="journal-row" role="list">
+
+          <div class="journal-card" role="listitem" id="journal-london-fog">
+            <span class="journal-tag">Recipe</span>
+            <div class="journal-art">
+              <img src="assets/journal_london_fog.png" alt="London Fog Earl Grey Latte" class="journal-img" />
+            </div>
+            <h3>London Fog Earl Grey Latte</h3>
+          </div>
+
+          <div class="journal-card" role="listitem" id="journal-nice-matcha">
+            <span class="journal-tag">Caffeine</span>
+            <div class="journal-art">
+              <img src="assets/journal_nice_matcha.png" alt="Nice Matcha Drinks to Delight" class="journal-img" />
+            </div>
+            <h3>Nice Matcha Drinks to Delight!</h3>
+          </div>
+
+          <div class="journal-card" role="listitem" id="journal-iced-matcha">
+            <span class="journal-tag">Matcha</span>
+            <div class="journal-art">
+              <img src="assets/journal_iced_matcha.png" alt="Nice Iced Matcha Latte" class="journal-img" />
+            </div>
+            <h3>"Nice" Iced Matcha Latte</h3>
+          </div>
+
+          <div class="journal-card" role="listitem" id="journal-london-fog">
+            <span class="journal-tag">Recipe</span>
+            <div class="journal-art">
+              <img src="assets/journal_london_fog.png" alt="London Fog Earl Grey Latte" class="journal-img" />
+            </div>
+            <h3>London Fog Earl Grey Latte</h3>
+          </div>
+
+          <div class="journal-card" role="listitem" id="journal-nice-matcha">
+            <span class="journal-tag">Caffeine</span>
+            <div class="journal-art">
+              <img src="assets/journal_nice_matcha.png" alt="Nice Matcha Drinks to Delight" class="journal-img" />
+            </div>
+            <h3>Nice Matcha Drinks to Delight!</h3>
+          </div>
+
+        </div>
+        <div class="journal-footer">
+          <div class="slider-dots" role="tablist" aria-label="Journal pages">
+            <span class="active" role="tab" aria-selected="true"></span>
+            <span role="tab" aria-selected="false"></span>
+          </div>
+          <a href="#footer" class="pill-button dark wide" id="explore-journal-btn">Explore The Tea Journal</a>
+        </div>
+      </section>
+
+      <!-- ===== STORY FEATURE ===== -->
+      <section class="story-feature" id="story-feature">
+        <div class="story-card">
+          <h2>Great Tea.<br />In Good Company.</h2>
+          <p>
+            Discover the people, places, and purpose behind each blend in our
+            growing tea world.
+          </p>
+          <a href="#origins" class="pill-button light" id="about-us-btn">About Us</a>
+        </div>
+        <div class="story-scene">
+          <img
+            src="assets/story_feature_tile.png"
+            alt="Hand placing tea sachet on orange tile wall"
+            class="story-photo"
+          />
+        </div>
+      </section>
+
+      <!-- ===== NEWSLETTER ===== -->
+      <section class="newsletter" id="account">
+        <div class="newsletter-inner">
+          <div class="newsletter-text">
+            <p class="newsletter-kicker">Steep with us</p>
+            <h2>
+              Get news stories, brewing tips, and special offers straight to
+              your inbox.
+            </h2>
+          </div>
+          <div class="newsletter-right">
+            <form class="newsletter-form" id="newsletter-form" onsubmit="return false;">
+              <input
+                type="email"
+                placeholder="name@email.com"
+                aria-label="Email address"
+                id="newsletter-email"
+              />
+              <button type="submit" class="pill-button dark" id="newsletter-submit">Submit</button>
+            </form>
+            <div class="social-row" aria-label="Social media links">
+              <a href="#" aria-label="Facebook" id="social-facebook" class="social-link">
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <a href="#" aria-label="Instagram" id="social-instagram" class="social-link">
+                <i class="ri-instagram-line"></i>
+              </a>
+              <a href="#" aria-label="LinkedIn" id="social-linkedin" class="social-link">
+                <i class="ri-linkedin-box-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-panel">
+        <div class="footer-col">
+          <h3>Tea Varieties</h3>
+          <a href="#shop" id="footer-whole-leaf">Whole Leaf Tea Sachets</a>
+          <a href="#shop" id="footer-pure-matcha">Pure Matcha</a>
+          <a href="#shop" id="footer-tea-lattes">Tea Lattes</a>
+          <a href="#shop" id="footer-iced-tea">Iced Tea</a>
+        </div>
+        <div class="footer-col">
+          <h3>Collections</h3>
+          <a href="#shop" id="footer-matcha">Matcha</a>
+          <a href="#shop" id="footer-chai">Chai</a>
+          <a href="#shop" id="footer-organic">Organic Tea</a>
+          <a href="#shop" id="footer-naked">Naked Tea Sachets</a>
+          <a href="#shop" id="footer-black">Black Tea</a>
+          <a href="#shop" id="footer-green">Green Tea</a>
+          <a href="#shop" id="footer-herbal">Herbal Tea</a>
+          <a href="#shop" id="footer-caffeine-free">Caffeine-Free</a>
+          <a href="#shop" id="footer-gifts">Gift &amp; Samplers</a>
+        </div>
+        <div class="footer-col">
+          <h3>Lattes</h3>
+          <a href="#lattes" id="footer-nice-matcha">Nice Matcha</a>
+          <a href="#lattes" id="footer-barista-matcha">Barista Matcha</a>
+          <a href="#lattes" id="footer-nice-chai">Nice Chai</a>
+          <a href="#lattes" id="footer-barista-chai">Barista Chai</a>
+          <a href="#lattes" id="footer-golden-latte">Two Roots Golden Latte</a>
+        </div>
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <a href="#origins" id="footer-our-story">Our Story</a>
+          <a href="#discover" id="footer-our-spirit">Our Spirit</a>
+          <a href="#footer" id="footer-faq">FAQ</a>
+          <a href="#reviews" id="footer-reviews">Reviews</a>
+        </div>
+        <div class="footer-col">
+          <h3>Tea Journal</h3>
+          <a href="#journal" id="footer-all-articles">All Articles</a>
+          <a href="#journal" id="footer-tea-101">Tea 101</a>
+          <a href="#journal" id="footer-recipes">Recipes</a>
+          <a href="#journal" id="footer-sustainability">Sustainability</a>
+        </div>
+        <div class="footer-col">
+          <h3>Support</h3>
+          <a href="#footer" id="footer-contact">Contact</a>
+          <a href="#account" id="footer-my-account">My Account</a>
+          <a href="#footer" id="footer-loyal-tea">Loyal-Tea</a>
+          <a href="#footer" id="footer-shipping">Shipping &amp; Returns</a>
+          <a href="#footer" id="footer-privacy">Privacy Policy</a>
+          <a href="#footer" id="footer-terms">Terms &amp; Conditions</a>
+        </div>
+        <div class="footer-col">
+          <h3>Cafe &amp; Wholesale Partners</h3>
+          <a href="#partners" id="footer-cafe-partners">Cafe &amp; Wholesale Partners</a>
+          <a href="#partners" id="footer-wholesale-login">Wholesale Login</a>
+          <a href="#partners" id="footer-product-files">Product &amp; Media Files</a>
+          <a href="#partners" id="footer-displays">Displays &amp; Starter Kits</a>
+          <a href="#partners" id="footer-brew-guide">Brew Guide</a>
+          <a href="#partners" id="footer-wholesale-catalog">Wholesale Catalog</a>
+        </div>
+      </div>
+
+      <!-- Footer Landscape (illustrated mountains + logo) -->
+      <div class="footer-landscape">
+        <div class="mountain-layer layer-back"></div>
+        <div class="mountain-layer layer-mid"></div>
+        <div class="mountain-layer layer-front"></div>
+        <div class="footer-trees">
+          <div class="tree tree-a"></div>
+          <div class="tree tree-b"></div>
+          <div class="tree tree-c"></div>
+          <div class="tree tree-d"></div>
+          <div class="tree tree-e"></div>
+        </div>
+        <img
+          src="assets/Twoleaves_logo.svg"
+          alt="Two Leaves and a Bud logo"
+          class="footer-logo"
+        />
+        <p class="footer-copy">
+          &copy; Two Leaves and a Bud 2026
+        </p>
+      </div>
+    </footer>
+
+    
+  </body>
+</html>
